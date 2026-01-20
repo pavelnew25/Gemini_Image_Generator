@@ -1,0 +1,6 @@
+python-dotenv
+requests
+typer
+Pillow
+google-genai
+python-telegram-bot
